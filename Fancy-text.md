@@ -2,5 +2,4 @@
 
 # Custom in-text commands
 ### text_add_func
-**Syntax**
-`text_add_func(name, func)`
+`text_add_func(name: string, func: method) -> undefined`
