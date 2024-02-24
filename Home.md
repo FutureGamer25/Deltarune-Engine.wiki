@@ -1,2 +1,2 @@
 # Features
-- [Fancy Text](Fancy-text)
+- [Fancy text](Fancy-text)
