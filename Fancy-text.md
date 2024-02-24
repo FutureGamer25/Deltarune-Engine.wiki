@@ -1,6 +1,6 @@
 # In-text commands
 
 # Custom in-text commands
-```gml
-text_add_func(name, func)
-```
+## text_add_func
+**Syntax**
+`text_add_func(name, func)`
