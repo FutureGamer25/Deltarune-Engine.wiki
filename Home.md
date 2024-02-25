@@ -1,5 +1,5 @@
 # Welcome
-- [credits]
+- [Credits]
 
 # Features
 - [Fancy text](Fancy-text)
